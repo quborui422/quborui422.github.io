@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>屈博瑞 - 简历</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #fff;
+            color: #20252b;
+            font-family: "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif;
+            font-size: 10.5pt;
+            line-height: 1.55
+        }
+
+        .resume {
+            width: min(100%, 960px);
+            margin: 0 auto;
+            padding: 32px 36px 40px
+        }
+
+        .hero {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 24px;
+            border-bottom: 2px solid #1d4668;
+            padding-bottom: 11px;
+            margin-bottom: 14px
+        }
+
+        .hero-info {
+            min-width: 0
+        }
+
+        .profile-photo {
+            width: 104px;
+            height: 136px;
+            flex: 0 0 auto;
+            object-fit: cover;
+            object-position: center top;
+            border: 1px solid #d4dce2;
+        }
+
+        .name {
+            font-size: 28pt;
+            letter-spacing: 2px;
+            font-weight: 700;
+            color: #173b59
+        }
+
+        .role {
+            font-size: 12pt;
+            color: #48708c;
+            margin-top: 2px
+        }
+
+        .contact {
+            margin-top: 7px;
+            color: #4d5963
+        }
+
+        .section {
+            margin-top: 13px
+        }
+
+        .section h2 {
+            font-size: 14pt;
+            color: #173b59;
+            border-left: 4px solid #2c7098;
+            padding-left: 8px;
+            margin: 0 0 7px;
+            font-weight: 700
+        }
+
+        .section ul {
+            list-style: none;
+            margin: 0;
+            padding: 0
+        }
+
+        .section li {
+            position: relative;
+            padding-left: 16px;
+            margin: 4px 0;
+            text-align: justify
+        }
+
+        .section li:before {
+            content: "•";
+            position: absolute;
+            left: 2px;
+            color: #2c7098;
+            font-weight: 700
+        }
+
+        .sub li {
+            padding-left: 15px;
+            margin: 3px 0
+        }
+
+        .sub li:before {
+            content: "◦"
+        }
+
+        .job,
+        .project,
+        .edu {
+            margin: 7px 0 10px
+        }
+
+        .line {
+            display: flex;
+            justify-content: space-between;
+            gap: 14px;
+            font-weight: 700;
+            color: #253f54
+        }
+
+        .date {
+            white-space: nowrap;
+            color: #5e6d78;
+            font-weight: 400
+        }
+
+        .muted {
+            color: #5e6d78;
+            font-weight: 400
+        }
+
+        .tagline {
+            font-size: 11pt;
+            color: #304e65
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4px 24px
+        }
+
+        .grid li {
+            margin: 3px 0
+        }
+
+        @media(max-width:900px) {
+            .resume {
+                padding: 22px 20px 28px
+            }
+
+            .line {
+                display: block
+            }
+
+            .hero {
+                gap: 16px
+            }
+
+            .profile-photo {
+                width: 84px;
+                height: 110px
+            }
+
+            .date {
+                display: block;
+                margin-top: 2px
+            }
+
+            .grid {
+                grid-template-columns: 1fr
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="resume">
+        <header class="hero">
+            <div class="hero-info">
+                <div class="name">屈博瑞</div>
+                <div class="role">Java开发工程师 / AI工程化研发</div>
+                <div class="contact">男　|　31岁　|　籍贯：西安　|　共产党员<br>18811051433　|　quborui422@qq.com</div>
+            </div>
+            <img class="profile-photo" src="profile.png" alt="屈博瑞证件照">
+        </header>
+        <section class="section">
+            <h2>个人优势</h2>
+            <ul>
+                <li><b>复合型技术背景：</b>拥有计算机视觉（目标检测）与后端开发的双重背景，深谙“算法-工程-业务”的全链路闭环，擅长将底层算法模型转化为高可用、标准化的后端服务，极大降低业务侧的AI接入成本。
+                </li>
+                <li><b>扎实的工程交付能力：</b>4年企业级Java开发经验，能够独立负责从需求拆解、架构设计到微服务上线部署的全生命周期管理，具备保障复杂业务模块稳定交付的能力。</li>
+                <li><b>高并发与性能治理：</b>对系统性能瓶颈有敏锐嗅觉，主导过慢查询治理与多级缓存策略优化，曾将核心接口响应时间提升40%；熟练运用异步消息机制进行流量削峰与系统解耦。</li>
+                <li><b>出色的沟通与协作：</b>具备优秀的英文技术文档阅读与沟通能力，注重代码规范；作为算法与业务端的桥梁，能高效推动跨部门团队（算法、前端、测试）的协作与项目落地。</li>
+            </ul>
+        </section>
+        <section class="section">
+            <h2>专业技能</h2>
+            <ul>
+                <li><b>后端架构：</b>精通 Java 核心开发，深入理解 Spring Boot / Spring Cloud
+                    微服务架构体系；熟练掌握声明式事务管理及核心注解底层原理，能够构建高可用、易扩展的后端服务。</li>
+                <li><b>中间件与数据库：</b>熟练使用 MySQL，精通索引设计与执行计划（EXPLAIN）分析，具备丰富的 SQL 优化实战经验；熟练运用 Redis 缓存策略与 RabbitMQ
+                    消息队列解决高并发场景下的数据读写与系统解耦问题。</li>
+                <li><b>AI 工程化部署：</b>熟悉机器视觉（特别是 YOLO 系列目标检测）算法原理；熟练掌握 ONNX 等推理引擎的对接与模型转换，具备丰富的算法底层推理服务化封装经验。</li>
+                <li><b>运维与部署：</b>熟练操作 Linux 系统，精通 Docker 容器化技术；具备独立的线上环境部署、监控报警配置及复杂故障排查定位能力。</li>
+            </ul>
+        </section>
+        <section class="section">
+            <h2>工作经历</h2>
+            <div class="job">
+                <div class="line">西安航天天绘数据技术有限公司 | 软件开发工程师 <span class="date">2023.07 - 2026.06</span></div>
+                <ul>
+                    <li>作为核心开发人员，主导企业级数据处理与算法服务平台的微服务架构设计与落地。</li>
+                    <li>负责连接算法团队与业务前端，将底层模型推理能力转化为稳定、标准的高并发后端服务。</li>
+                    <li>负责线上系统的性能调优、容器化部署及日常故障排查，保障核心业务链路的高可用。</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>工作经历（续）</h2>
+            <div class="job">
+                <div class="line">厦门市美亚柏科信息安全研究所有限公司 | 算法工程师 <span class="date">2021.07 - 2022.08</span></div>
+                <ul>
+                    <li>负责交通视频场景下车辆检测算法（基于 YOLOv5）的研发与工程化封装，打通 AI 模型到业务调用的技术闭环。</li>
+                </ul>
+            </div>
+            <div class="job">
+                <div class="line">早期经历（测试与运维工程师） <span class="date">2017.07 - 2019.12</span></div>
+                <ul>
+                    <li>曾在西安软通动力与北京电力自动化设备有限公司担任软件测试工程师与设备运维工程师，积累了扎实的系统排错、接口测试及软硬件联调经验。</li>
+                </ul>
+            </div>
+        </section>
+        <section class="section">
+            <h2>项目经历</h2>
+            <div class="project">
+                <div class="line">企业级数据处理与算法服务平台 <span class="date">2023.07 - 2026.06</span></div>
+                <ul>
+                    <li><b>项目背景：</b>公司核心业务的底层支撑系统，提供海量数据处理、算法服务统一管理及高并发业务调度能力。</li>
+                    <li><b>核心贡献：</b>
+                        <ul class="sub">
+                            <li><b>微服务设计：</b>基于 Spring Cloud 规范设计并开发核心业务模块，编写高质量 RESTful API，保障多端调用的安全性。</li>
+                            <li><b>性能与慢查询治理：</b>针对核心查询链路，通过剖析执行计划重构复杂 SQL 并优化索引，使核心业务查询性能提升约 30%；针对高频读取接口引入 Redis
+                                缓存，缓解数据库 I/O 压力，接口响应时间缩短 40%。</li>
+                            <li><b>高并发与解耦：</b>设计并落地基于 RabbitMQ 的异步任务处理机制，剥离耗时业务逻辑，实现系统的流量削峰与解耦。</li>
+                            <li><b>服务容器化：</b>推进并实施 Docker 容器化部署方案，抹平多环境配置差异；建立常态化线上日志监控机制，提升问题定位效率。</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>项目经历（续）</h2>
+            <div class="project">
+                <div class="line">基于YOLOv5的车辆检测算法服务化平台 <span class="date">2021.07 - 2023.07</span></div>
+                <ul>
+                    <li><b>项目背景：</b>将底层机器视觉算法转化为标准化的后端 API，为上层业务系统提供实时、准确的车辆检测能力。</li>
+                    <li><b>核心贡献：</b>
+                        <ul class="sub">
+                            <li><b>模型推理封装：</b>将复杂的 YOLOv5 模型调用逻辑通过 Spring Boot 封装为轻量级 HTTP API，大幅降低业务侧的 AI 接入门槛。</li>
+                            <li><b>跨语言适配：</b>解决模型在 Java 环境下的运行依赖问题，参与模型部署前的格式转换与参数对齐，保障推理精度与响应速度的平衡。</li>
+                            <li><b>环境一致性保障：</b>使用 Docker 将算法运行环境与后端服务一体化打包，实现服务的秒级弹性扩缩容。</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="section">
+            <h2>教育背景</h2>
+            <div class="edu">
+                <div class="line">西安电子科技大学 | 硕士 | 电子信息类 <span class="date">2020.09 - 2023.06</span></div>
+                <ul>
+                    <li>研究方向：基于深度学习（YOLOv5）的目标检测算法优化与工程化落地。</li>
+                </ul>
+            </div>
+            <div class="edu">
+                <div class="line">西安理工大学 | 本科 | 自动化 <span class="date">2013.09 - 2017.06</span></div>
+            </div>
+        </section>
+        <section class="section">
+            <h2>语言与证书</h2>
+            <ul>
+                <li><b>英语能力：</b>大学英语六级（CET-6），具备流畅的英文技术文档阅读与日常交流能力。</li>
+            </ul>
+        </section>
+    </main>
+</body>
+
+</html>
